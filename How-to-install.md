@@ -2,7 +2,7 @@
 
 ### Step 1 - Download Cyber Engine Tweaks
 Download Cyber Engine Tweaks latest version<br />
-[Cyber Engine Tweaks](https://www.nexusmods.com/cyberpunk2077/mods/107)
+[Cyber Engine Tweaks](https://github.com/yamashi/CyberEngineTweaks/releases)
 
 ### Step 2 - Install Cyber Engine Tweaks
 Drop the contents of Cyber Engine Tweak (should be a ``bin`` folder) Zip file into the ``Cyberpunk 2077`` folder<br />
