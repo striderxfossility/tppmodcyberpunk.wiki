@@ -9,4 +9,6 @@ you could add and remove certain cameras, i have it on a todo list to let the pl
 
 Here you can change the view settings just like you used to, also you can delete cameras from here and add ones.
 
+After you changed te values, be sure to press the button ``Write changes``, its located at the top.
+
 ### Hope this helps
