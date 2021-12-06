@@ -29,3 +29,7 @@ Example:
 - Click on hotkeys to map the desired key to the function you want, to do this click "not bound" next to the function you want to map then press your desired key.
 
 ![](https://media.discordapp.net/attachments/795583215716663316/802685305554731058/CET_hotkeys.jpg)
+
+### Step 6 - Mapping input keys
+Under hotkeys there are 2 tabs, one is hotkeys (pic above) and the other one is inputs
+In inputs you find hold keys, (360 camera rotation, zoom in and out, move camera)
